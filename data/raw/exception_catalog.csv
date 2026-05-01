@@ -1,0 +1,3 @@
+exception_id,platform,query_name,scale_factor,run_number,latency_ms,median_ms,ratio,reason,timestamp
+E-SUP-Q2_frequ-SF1-R10,supabase,Q2_frequency_per_member,1,10,1568.214,514.164,3.05,latency 1568ms > 3.0× median 514ms,2026-05-01 07:39:31
+E-SUP-Q12_cumu-SF1-R13,supabase,Q12_cumulative_revenue_per_tenant,1,13,1395.365,335.431,4.16,latency 1395ms > 3.0× median 335ms,2026-05-01 07:51:03
